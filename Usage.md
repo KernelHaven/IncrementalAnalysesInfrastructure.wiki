@@ -4,13 +4,12 @@ In order to benefit from the infrastructure, you need to use it in conjunction w
 
 * [IncrementalDeadCodeAnalysis](https://github.com/KernelHaven/IncrementalDeadCodeAnalysis)
 
-An incremental analysis uses a git-diff file as main input. This git-diff file should describe new changes that are introduced to the files within the source_tree directory. It is automatically applied to the files within that directory. The following snippet shows an example for the configuration-file of an incremental analysis. It only shows the portion describing analysis parameters, as the parameters for extractors and general pipeline parameters remain the same as usual in KernelHaven.
-
-The git-diff file generated as input should be generated using the options ```--no-renames```, ```--binary``` and ```-U100000```. An example for this would be the following command line call:
+An incremental analysis uses a git-diff file as main input. This git-diff file should describe new changes that are introduced to the files within the source_tree directory. It is automatically applied to the files within that directory. The git-diff file used as input should be generated using the options ```--no-renames```, ```--binary``` and ```-U100000```. An example for this would be the following command line call:
 ```
 git diff --no-renames --binary -U100000 oldCommitHash newCommitHash
 ```
 
+The following snippet shows an example for the configuration-file of an incremental analysis. It only shows the portion describing analysis parameters, as the parameters for extractors and general pipeline parameters remain the same as usual in KernelHaven.
 
 ```
 ##############################
