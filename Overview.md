@@ -1,10 +1,10 @@
 ## Non-Incremental Analyses in KernelHaven
-![KernelHaven](media/KernelHaven.svg)
+![KernelHaven](media/KernelHaven.png)
 
 The execution of an analysis in KernelHaven in most cases can be broken down into two mandatory phases as shown in the figure above. In the Extraction-Phase, KernelHaven extracts models from the codebase. In the Analysis-Phase, the resulting models are used to compute the analysis results.
 
 ## Incremental Analyses in KernelHaven
-![KernelHaven](media/KernelHavenIncremental.svg)
+![KernelHaven](media/KernelHavenIncremental.png)
 While the Analysis- and Extraction-Phase as present in non incremental analyses are also present for analyses implemented with the incremental infrastructure, there are additional mandatory tasks which get executed in two more phases - the Preparation-Phase and the Post-Extraction-Phase. The resulting four phases are visualized in the figure above.
 
 The Preparation-Phase is the first phase in an incremental analysis. Its purpose is to update the codebase and reduce the number of files that the extraction has to run on. This saves computational effort when running the extractors as some parts of the codebase may not need to be processed again. Instead the result of previous extractions may be reused. In fact some (or all) of the extractors might not even need to be executed at all if the files they work with did not change. For the code model, KernelHaven allows the configuration-object to define which files the extractor should run on. Therefore the configuration gets modified to activate or deactivate extractors and to define the relevant subset of files for the code extractor. Those modifications happens in the Preparation-Phase before the Extraction-Phase starts.
