@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="64 622 1e3 642" width="1000" height="642">
+  <defs>
+    <font-face font-family="Helvetica Neue" font-size="16" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -2 5 4" markerWidth="5" markerHeight="4" color="black">
+      <g>
+        <path d="M 2.5142857 0 L 0 -.9428571 L 0 .9428571 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.8.1 
+    <dc:date>2018-07-13 09:14:15 +0000</dc:date>
+  </metadata>
+  <g id="Arbeitsfl_che_1" fill-opacity="1" stroke-dasharray="none" stroke="none" stroke-opacity="1" fill="none">
+    <title>Canvas 1</title>
+    <g id="Arbeitsfl_che_1: Layer 1">
+      <title>Layer 1</title>
+      <g id="Graphic_31">
+        <rect x="66.90566" y="623.1964" width="996.0943" height="295" fill="white"/>
+        <rect x="66.90566" y="623.1964" width="996.0943" height="295" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(71.90566 628.1964)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="0" y="15">KernelHaven-Pipeline</tspan>
+        </text>
+      </g>
+      <g id="Graphic_30">
+        <rect x="588.375" y="651" width="206" height="239" fill="white"/>
+        <rect x="588.375" y="651" width="206" height="239" stroke="#ff0027" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+        <text transform="translate(593.375 656)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="0" y="15">Post-Extraction-Phase</tspan>
+        </text>
+      </g>
+      <g id="Graphic_29">
+        <rect x="825" y="651.1964" width="215" height="239" fill="white"/>
+        <rect x="825" y="651.1964" width="215" height="239" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(830 656.1964)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="0" y="15">Analysis-Phase</tspan>
+        </text>
+      </g>
+      <g id="Graphic_28">
+        <rect x="351" y="651" width="198" height="239" fill="white"/>
+        <rect x="351" y="651" width="198" height="239" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(356 656)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="0" y="15">Extraction-Phase</tspan>
+        </text>
+      </g>
+      <g id="Graphic_27">
+        <path d="M 312 746.4973 C 312 732.572 309.3838 730.84915 290.27318 717.0679 L 290.0713 716.9253 C 270.85974 703 270.65992 703 250.94366 703 C 224.69102 703 106 703 106 703 L 106 834 C 106 842.8366 113.16344 850 122 850 L 296 850 C 304.83656 850 312 842.8366 312 834 L 312 746.4973 Z" fill="white"/>
+        <path d="M 312 746.4973 C 312 732.572 309.3838 730.84915 290.27318 717.0679 L 290.0713 716.9253 C 270.85974 703 270.65992 703 250.94366 703 C 224.69102 703 106 703 106 703 L 106 834 C 106 842.8366 113.16344 850 122 850 L 296 850 C 304.83656 850 312 842.8366 312 834 L 312 746.4973 Z M 312 745.7799 C 312 732.572 311.79812 732.572 270.65992 732.572 L 270.65992 732.572 C 270.65992 703.1441 270.65992 703 252.15082 703" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(111 739.604)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="0" y="15">Codebase</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="0" y="33.448">-.c/.h/.s</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="0" y="51.895996">-Kbuild/Make</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="0" y="70.34399">-KConfig</tspan>
+        </text>
+      </g>
+      <g id="Graphic_26">
+        <path d="M 395.625 703 L 491 703 C 499.83656 703 507 710.16344 507 719 L 507 834 C 507 842.8366 499.83656 850 491 850 L 395.625 850 C 386.78844 850 379.625 842.8366 379.625 834 L 379.625 719 C 379.625 710.16344 386.78844 703 395.625 703 Z" fill="white"/>
+        <path d="M 395.625 703 L 491 703 C 499.83656 703 507 710.16344 507 719 L 507 834 C 507 842.8366 499.83656 850 491 850 L 395.625 850 C 386.78844 850 379.625 842.8366 379.625 834 L 379.625 719 C 379.625 710.16344 386.78844 703 395.625 703 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(384.625 767.276)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="22.1035" y="15">Extractors</tspan>
+        </text>
+      </g>
+      <g id="Graphic_25">
+        <path d="M 862.5 703 L 1002.5 703 C 1011.3366 703 1018.5 710.16344 1018.5 719 L 1018.5 850 C 1018.5 858.8366 1011.3366 866 1002.5 866 L 862.5 866 C 853.6634 866 846.5 858.8366 846.5 850 L 846.5 719 C 846.5 710.16344 853.6634 703 862.5 703 Z" fill="white"/>
+        <path d="M 862.5 703 L 1002.5 703 C 1011.3366 703 1018.5 710.16344 1018.5 719 L 1018.5 850 C 1018.5 858.8366 1011.3366 866 1002.5 866 L 862.5 866 C 853.6634 866 846.5 858.8366 846.5 850 L 846.5 719 C 846.5 710.16344 853.6634 703 862.5 703 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(851.5 775.276)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="51.52" y="15">Analysis</tspan>
+        </text>
+      </g>
+      <g id="Graphic_24">
+        <path d="M 490.90566 1209.8863 C 490.90566 1203.0657 488.28946 1202.2219 469.17884 1195.4719 L 468.97696 1195.402 C 449.7654 1188.5815 449.5656 1188.5815 429.8493 1188.5815 C 403.5967 1188.5815 284.90566 1188.5815 284.90566 1188.5815 L 284.90566 1244.5815 C 284.90566 1253.418 292.0691 1260.5815 300.90566 1260.5815 L 474.90566 1260.5815 C 483.7422 1260.5815 490.90566 1253.418 490.90566 1244.5815 L 490.90566 1209.8863 Z" fill="white"/>
+        <path d="M 490.90566 1209.8863 C 490.90566 1203.0657 488.28946 1202.2219 469.17884 1195.4719 L 468.97696 1195.402 C 449.7654 1188.5815 449.5656 1188.5815 429.8493 1188.5815 C 403.5967 1188.5815 284.90566 1188.5815 284.90566 1188.5815 L 284.90566 1244.5815 C 284.90566 1253.418 292.0691 1260.5815 300.90566 1260.5815 L 474.90566 1260.5815 C 483.7422 1260.5815 490.90566 1253.418 490.90566 1244.5815 L 490.90566 1209.8863 Z M 490.90566 1209.5349 C 490.90566 1203.0657 490.7038 1203.0657 449.5656 1203.0657 L 449.5656 1203.0657 C 449.5656 1188.652 449.5656 1188.5815 431.0565 1188.5815" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(289.90566 1215.3575)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="35.04" y="15">Configuration File</tspan>
+        </text>
+      </g>
+      <g id="Line_23">
+        <line x1="312" y1="776.5" x2="351.725" y2="776.5" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+      </g>
+      <g id="Graphic_22">
+        <path d="M 400.625 711 L 500.625 711 C 509.46156 711 516.625 718.16344 516.625 727 L 516.625 842 C 516.625 850.8366 509.46156 858 500.625 858 L 400.625 858 C 391.78844 858 384.625 850.8366 384.625 842 L 384.625 727 C 384.625 718.16344 391.78844 711 400.625 711 Z" fill="white"/>
+        <path d="M 400.625 711 L 500.625 711 C 509.46156 711 516.625 718.16344 516.625 727 L 516.625 842 C 516.625 850.8366 509.46156 858 500.625 858 L 400.625 858 C 391.78844 858 384.625 850.8366 384.625 842 L 384.625 727 C 384.625 718.16344 391.78844 711 400.625 711 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(389.625 775.276)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="24.416" y="15">Extractors</tspan>
+        </text>
+      </g>
+      <g id="Graphic_21">
+        <path d="M 406.625 718 L 506.625 718 C 515.46156 718 522.625 725.16344 522.625 734 L 522.625 849 C 522.625 857.8366 515.46156 865 506.625 865 L 406.625 865 C 397.78844 865 390.625 857.8366 390.625 849 L 390.625 734 C 390.625 725.16344 397.78844 718 406.625 718 Z" fill="white"/>
+        <path d="M 406.625 718 L 506.625 718 C 515.46156 718 522.625 725.16344 522.625 734 L 522.625 849 C 522.625 857.8366 515.46156 865 506.625 865 L 406.625 865 C 397.78844 865 390.625 857.8366 390.625 849 L 390.625 734 C 390.625 725.16344 397.78844 718 406.625 718 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(395.625 782.276)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="24.416" y="15">Extractors</tspan>
+        </text>
+      </g>
+      <g id="Graphic_20">
+        <path d="M 641.375 702 L 741.375 702 C 750.2116 702 757.375 709.16344 757.375 718 L 757.375 849 C 757.375 857.8366 750.2116 865 741.375 865 L 641.375 865 C 632.53844 865 625.375 857.8366 625.375 849 L 625.375 718 C 625.375 709.16344 632.53844 702 641.375 702 Z" fill="white"/>
+        <path d="M 641.375 702 L 741.375 702 C 750.2116 702 757.375 709.16344 757.375 718 L 757.375 849 C 757.375 857.8366 750.2116 865 741.375 865 L 641.375 865 C 632.53844 865 625.375 857.8366 625.375 849 L 625.375 718 C 625.375 709.16344 632.53844 702 641.375 702 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(630.375 765.052)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="2.912" y="15">IncrementalPost</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="24.856" y="33.448">Extraction</tspan>
+        </text>
+      </g>
+      <g id="Line_19">
+        <line x1="933" y1="1064" x2="932.6957" y2="893.9" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+      </g>
+      <g id="Line_18">
+        <line x1="511" y1="783.8036" x2="597.4751" y2="783.5759" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+      </g>
+      <g id="Line_16">
+        <line x1="757.375" y1="783.7504" x2="818.6002" y2="783.9827" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+      </g>
+      <g id="Line_14">
+        <line x1="694.72485" y1="1062.0717" x2="692.6905" y2="892.898" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+      </g>
+      <g id="Line_13">
+        <line x1="457.2312" y1="1060.1498" x2="456.8538" y2="892.8999" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+      </g>
+      <g id="Graphic_12">
+        <rect x="174.5" y="992.7736" width="69" height="30" fill="white"/>
+        <text transform="translate(179.5 998.5496)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".452" y="15">updates</tspan>
+        </text>
+      </g>
+      <g id="Graphic_11">
+        <path d="M 272.90566 1209.8863 C 272.90566 1203.0657 270.28946 1202.2219 251.17884 1195.4719 L 250.97696 1195.402 C 231.7654 1188.5815 231.56558 1188.5815 211.84932 1188.5815 C 185.59668 1188.5815 66.90566 1188.5815 66.90566 1188.5815 L 66.90566 1244.5815 C 66.90566 1253.418 74.0691 1260.5815 82.90566 1260.5815 L 256.90566 1260.5815 C 265.7422 1260.5815 272.90566 1253.418 272.90566 1244.5815 L 272.90566 1209.8863 Z" fill="white"/>
+        <path d="M 272.90566 1209.8863 C 272.90566 1203.0657 270.28946 1202.2219 251.17884 1195.4719 L 250.97696 1195.402 C 231.7654 1188.5815 231.56558 1188.5815 211.84932 1188.5815 C 185.59668 1188.5815 66.90566 1188.5815 66.90566 1188.5815 L 66.90566 1244.5815 C 66.90566 1253.418 74.0691 1260.5815 82.90566 1260.5815 L 256.90566 1260.5815 C 265.7422 1260.5815 272.90566 1253.418 272.90566 1244.5815 L 272.90566 1209.8863 Z M 272.90566 1209.5349 C 272.90566 1203.0657 272.70378 1203.0657 231.56558 1203.0657 L 231.56558 1203.0657 C 231.56558 1188.652 231.56558 1188.5815 213.05648 1188.5815" stroke="#ff0027" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+        <text transform="translate(71.90566 1215.3575)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="57.832" y="15">Git-Diff File</tspan>
+        </text>
+      </g>
+      <g id="Graphic_10">
+        <rect x="66.90566" y="951.4493" width="289" height="189.54726" fill="white"/>
+        <rect x="66.90566" y="951.4493" width="289" height="189.54726" stroke="#ff0027" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+        <text transform="translate(71.90566 956.4493)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="0" y="15">Preparation-Phase</tspan>
+        </text>
+      </g>
+      <g id="Graphic_9">
+        <path d="M 112.44531 1005 L 307.4453 1005 C 316.28187 1005 323.4453 1012.1634 323.4453 1021 L 323.4453 1095.2973 C 323.4453 1104.1338 316.28187 1111.2973 307.4453 1111.2973 L 112.44531 1111.2973 C 103.60876 1111.2973 96.44531 1104.1338 96.44531 1095.2973 L 96.44531 1021 C 96.44531 1012.1634 103.60876 1005 112.44531 1005 Z" fill="white"/>
+        <path d="M 112.44531 1005 L 307.4453 1005 C 316.28187 1005 323.4453 1012.1634 323.4453 1021 L 323.4453 1095.2973 C 323.4453 1104.1338 316.28187 1111.2973 307.4453 1111.2973 L 112.44531 1111.2973 C 103.60876 1111.2973 96.44531 1104.1338 96.44531 1095.2973 L 96.44531 1021 C 96.44531 1012.1634 103.60876 1005 112.44531 1005 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(101.44531 1048.9246)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="25.372" y="15">IncrementalPreparation</tspan>
+        </text>
+      </g>
+      <g id="Line_8">
+        <line x1="178.56637" y1="1188.5815" x2="190.6332" y2="1138.4233" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+      </g>
+      <g id="Line_7">
+        <line x1="349.4122" y1="1188.5815" x2="287.15234" y2="1130.3545" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+      </g>
+      <g id="Line_5">
+        <line x1="210.56647" y1="1005" x2="212.07532" y2="875.8981" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+      </g>
+      <g id="Graphic_4">
+        <rect x="157.90566" y="918.1964" width="107" height="30" fill="white"/>
+        <text transform="translate(162.90566 923.9724)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".252" y="15">&lt;&lt;updates&gt;&gt;</tspan>
+        </text>
+      </g>
+      <g id="Line_3">
+        <line x1="323.4453" y1="1059.0671" x2="933" y2="1064" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+      </g>
+      <g id="Graphic_6">
+        <rect x="522" y="1043.1486" width="132" height="30" fill="white"/>
+        <text transform="translate(527 1048.9246)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="12.704" y="15">Configuration</tspan>
+        </text>
+      </g>
+      <g id="Graphic_52">
+        <rect x="297" y="1149.9983" width="132" height="30" fill="white"/>
+        <text transform="translate(302 1155.7743)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="12.704" y="15">Configuration</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>
