@@ -1,6 +1,6 @@
 IncrementalAnalysesInfrastructure only provides the infrastructure for executing incremental analyses. It only contains a dummy analysis class that does only extract code, variability and build model but does not perform any analyses on them. To use the incremental infrastructure with KernelHaven, you need to download ```IncrementalAnalysesInfrastructure.jar```  from the releases section and place it into the plugins-folder of KernelHaven
 
-The incremental infrastructure does require [ComAn](https://github.com/SSE-LinuxAnalysis/ComAn/releases) to extract variability information from commits/diff-files. Therefore ComAn.jar needs to be placed in the plugin-folder of KernelHaven as well. Although other versions might work, we use version 1.0 (Initial Release) of the ComAn plugin.
+The incremental infrastructure does require [ComAn](https://github.com/SSE-LinuxAnalysis/ComAn/releases) to extract variability information from commits/diff-files. Therefore ```ComAn.jar``` needs to be placed in the plugin-folder of KernelHaven as well. Although other versions might work, we use version 1.0 (Initial Release) of the ComAn plugin.
 
 In order to benefit from the infrastructure, you need to use it in conjunction with Analysis plugins developed for this infrastructure. If you want to write your own plugins, the class HybridCacheAdapter helps you to adjust existing KernelHaven plugins to run incrementally. Furthermore the following incremental analysis-plugins have been developed:
 
