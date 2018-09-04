@@ -36,9 +36,6 @@ incremental.input.source_tree_diff = git.diff
 # The preparation class is mandatory! This must always be set to the same class for incremental analyses.
 preparation.class.0 = net.ssehub.kernel_haven.incremental.preparation.IncrementalPreparation
 
-# 
-incremental.diff_analyzer_class = net.ssehub.kernel_haven.incremental.diff.analyzer.VariabilityDiffAnalyzer
-
 # Filters can be set individually per model. 
 # Included filters are VariabilityChangeFilter, ChangeFilter, DefaultFilter
 incremental.code.filter = net.ssehub.kernel_haven.incremental.preparation.filter.VariabilityChangeFilter
