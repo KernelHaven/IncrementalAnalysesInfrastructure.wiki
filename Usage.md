@@ -20,14 +20,23 @@ The following snippet shows an example for the configuration-file of an incremen
 analysis.class = net.ssehub.kernel_haven.incremental.analysis.DoNothingAnalysis
 incremental.hybrid_cache.dir = hybrid_cache/
 
+# Defines whether the line-information should be updated
+# for files which are not considered for extraction. Default: false
+incremental.lines.update_lines = true
+
+# Defines whether information on variability changes should
+# be extracted from the diff file. 
+# Should be set to true when using any filters that process
+# variability change information. Default: false
+incremental.variability_analyzer = true
+
 # Path to git diff file
 incremental.input.source_tree_diff = git.diff
 
 # The preparation class is mandatory! This must always be set to the same class for incremental analyses.
 preparation.class.0 = net.ssehub.kernel_haven.incremental.preparation.IncrementalPreparation
 
-# Depending on the filters in use, this can either be set to VariabilityDiffAnalyzer or SimpleDiffAnalyzer.
-# The only advantage of SimpleDiffAnalyzer is its speed. Therefore VariabilityDiffAnalyzer is used as default.
+# 
 incremental.diff_analyzer_class = net.ssehub.kernel_haven.incremental.diff.analyzer.VariabilityDiffAnalyzer
 
 # Filters can be set individually per model. 
